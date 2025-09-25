@@ -1,0 +1,12 @@
+{
+  "name": "plantilladespliegue",
+  "version": "1.0.0",
+  "description": "1.- Clonar repo ```  git clone https://github.com/sistemas-ucol-mx/plantilla-despliegue ``` 2.-  Copia el código de tu proyecto en la carpeta public-html   ![imagen](./img/estructura1.png)",
+  "main": "db.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

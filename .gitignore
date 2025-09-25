@@ -1,0 +1,19 @@
+# Variables de entorno (¡muy importante no subirlas!)
+.env
+.env.local
+.env.*.local
+
+# Dependencias de Node.js (si usas npm o yarn)
+/node_modules/
+
+# Archivos de logs
+*.log
+/logs/
+
+# Archivos de configuración de editores de código
+.vscode/
+.idea/
+
+# Datos de la base de datos de Docker
+/mysql_data/
+
